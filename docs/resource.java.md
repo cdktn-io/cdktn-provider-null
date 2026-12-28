@@ -4,7 +4,9 @@
 
 ### Resource <a name="Resource" id="@cdktn/provider-null.resource.Resource"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/resources/resource null_resource}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/resources/resource | null_resource}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-null.resource.Resource.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 A map of arbitrary strings that, when changed, will force the null resource to be replaced, re-running any associated provisioners.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/resources/resource#triggers Resource#triggers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/resources/resource#triggers | Resource#triggers}
 
 ---
 
@@ -595,7 +597,7 @@ The construct id used in the generated config for the Resource to import.
 
 The id of the existing Resource that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/resources/resource#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/resources/resource#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -937,7 +939,7 @@ public java.util.Map<java.lang.String, java.lang.String> getTriggers();
 
 A map of arbitrary strings that, when changed, will force the null resource to be replaced, re-running any associated provisioners.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/resources/resource#triggers Resource#triggers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/resources/resource#triggers | Resource#triggers}
 
 ---
 

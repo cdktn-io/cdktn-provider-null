@@ -4,7 +4,9 @@
 
 ### DataNullDataSource <a name="DataNullDataSource" id="@cdktn/provider-null.dataNullDataSource.DataNullDataSource"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/data-sources/data_source null_data_source}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/data-sources/data_source | null_data_source}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-null.dataNullDataSource.DataNullDataSource.Initializer"></a>
 
@@ -436,7 +438,7 @@ The construct id used in the generated config for the DataNullDataSource to impo
 
 The id of the existing DataNullDataSource that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/data-sources/data_source#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/data-sources/data_source#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -804,7 +806,7 @@ If set, its literal value will be stored and returned.
 
 If not, its value defaults to `"default"`. This argument exists primarily for testing and has little practical use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/data-sources/data_source#has_computed_default DataNullDataSource#has_computed_default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/data-sources/data_source#has_computed_default | DataNullDataSource#has_computed_default}
 
 ---
 
@@ -818,7 +820,7 @@ public System.Collections.Generic.IDictionary<string, string> Inputs { get; set;
 
 A map of arbitrary strings that is copied into the `outputs` attribute, and accessible directly for interpolation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/data-sources/data_source#inputs DataNullDataSource#inputs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/data-sources/data_source#inputs | DataNullDataSource#inputs}
 
 ---
 

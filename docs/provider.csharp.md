@@ -4,7 +4,9 @@
 
 ### NullProvider <a name="NullProvider" id="@cdktn/provider-null.provider.NullProvider"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs null}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs | null}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-null.provider.NullProvider.Initializer"></a>
 
@@ -262,7 +264,7 @@ The construct id used in the generated config for the NullProvider to import.
 
 The id of the existing NullProvider that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -443,7 +445,7 @@ public string Alias { get; set; }
 
 Alias name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs#alias NullProvider#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs#alias | NullProvider#alias}
 
 ---
 

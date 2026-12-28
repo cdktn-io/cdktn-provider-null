@@ -4,7 +4,9 @@
 
 ### Resource <a name="Resource" id="@cdktn/provider-null.resource.Resource"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/resources/resource null_resource}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/resources/resource | null_resource}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-null.resource.Resource.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the Resource to import.
 
 The id of the existing Resource that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/resources/resource#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/resources/resource#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -873,7 +875,7 @@ Triggers *map[string]*string
 
 A map of arbitrary strings that, when changed, will force the null resource to be replaced, re-running any associated provisioners.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/resources/resource#triggers Resource#triggers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/null/3.3.2/docs/resources/resource#triggers | Resource#triggers}
 
 ---
 
